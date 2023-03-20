@@ -88,7 +88,7 @@
 * The request will sit in the pending friend requests until the other person accepts. 
 * Once the other person accepts, both users are added to the other's friend list. 
 
-* Using websockets, send notification of the friend request. (Bonus) 
+* (Bonus) Using websockets, send notification of the friend request. 
 
 
 ### Read (view) Friends
@@ -103,7 +103,23 @@
   * Removing a friend will remove each respective user from both friend lists. 
 
 
-## Messages (CRD)
+## Groups (CRUD) 
+
+### Create Group 
+* As a logged in user, I want to be able to create a group and add members.
+* I want to be able to add group members to my group if I am the owner of the group. 
+
+### Read Group
+* As a logged in user I want to be able to 
+
+### Update Group 
+* As a logged in user and as the owner of the group I want to be able to edit the details of the group and delete 
+
+### Delete Group 
+* As a logged in user and as the owner of the group 
+
+
+## BONUS Messages (CRD)
 
 ### Create Message
 * As a logged in user, I want to be able to send a message to my friend by typing in their email address using web sockets.
@@ -112,12 +128,18 @@
 * As a logged in user, I want to be able to see the past history of my messages with someone and see all incoming messages. 
 * As a logged in user, I want to be able to create group messages (Bonus)
 
-
-### Delete Friend
-* As a logged in user, I want to be able to remove a friend by clicking on their unfriend button on their profile. 
-  * This will open up a modal that asks to confirm if I want to remove them as a friend or not. 
-  * Removing a friend will remove each respective user from both friend lists. 
+### Delete Message
+* As a logged in user, I want to be able to remove a message by clicking on delete message. 
 
 
+## BONUS Events (CRD) 
 
+### Create Event
+* As a logged in user, I want to be able create an event (using google maps API to show the event). 
+
+### Read Event
+* As a logged in user, I want to be able to see the event details, event members (who is going and not going). 
+
+### Delete Event
+* As a logged in user, I want to be able to remove a message by clicking on delete message. 
 
