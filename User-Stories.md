@@ -31,7 +31,7 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to /login so that I can easily log out to keep my information secure.
 
-### User Profile 
+### (Bonus) User Profile (RU) 
 * As a logged in user, I want to be able to view my profile and all my associated posts, photos, and friends. 
 * As a logged in user, I want to be able to view my friend's profile and all their associated posts, photos, and friends.
 
@@ -108,15 +108,20 @@
 ### Create Group 
 * As a logged in user, I want to be able to create a group and add members.
 * I want to be able to add group members to my group if I am the owner of the group. 
+  * Non member users can request to join a group, as the owner of a group I can choose to accept or deny. 
 
 ### Read Group
-* As a logged in user I want to be able to 
+* As a logged in user I want to be able to able to see all group details and posts if I am a member. 
 
 ### Update Group 
 * As a logged in user and as the owner of the group I want to be able to edit the details of the group and delete 
 
 ### Delete Group 
 * As a logged in user and as the owner of the group 
+
+
+## BONUS Search (R)
+* As a logged in user I can search for a user (all friends and nonfriends) to click on their profile. 
 
 
 ## BONUS Messages (CRD)
